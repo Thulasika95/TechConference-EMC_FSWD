@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Conference 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>
+        Tech Conference
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" />
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="navbar" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>    
+    <section class="hero-banner">
+      <div class="hero-container">
+        <div class="hero-content fade-up">
+
+          <h1>Architecting the Next Era of <span class="gradient-text">Intelligent Systems</span></h1>
+
+          <p class="hero-desc">
+            Three days of deep-dive engineering talks, live distributed-systems workshops, and hands-on AI architecture
+            labs with 1,500+ developers.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#explore" class="btn-primary">Get Conference Pass</a>
+            <a href="#schedule" class="btn-outline">Explore Schedule</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>45+</strong>
+              <span>Tech Sessions</span>
+            </div>
+            <div class="stat-line" aria-hidden="true"></div>
+            <div class="stat-box">
+              <strong>28</strong>
+              <span>Global Speakers</span>
+            </div>
+            <div class="stat-line" aria-hidden="true"></div>
+            <div class="stat-box">
+              <strong>4</strong>
+              <span>Hands-On Tracks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-up delay-1">
+          <div class="hero-image-frame">
+            <img src="image.jpg" alt="Intelligent Software and AI Architecture Illustration" class="hero-image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="main-wrapper">
+      <div class="bento-grid">
+        <article class="card card-intro">
+          <span class="card-tag">CONFERENCE INTRODUCTION</span>
+          <h2>Engineered for Builders &amp; Architects</h2>
+          <p>
+            Join principal engineers, open-source maintainers, and full-stack developers for practical architecture
+            patterns, live code labs, and zero marketing fluff.
+          </p>
+        </article>
+
+        <!-- 2. Square Card (Row 1, Middle) -->
+        <article class="card card-about" id="about">
+          <div class="card-icon" aria-hidden="true">&#9881;</div>
+          <h2>About the Event</h2>
+          <p>1,500+ developers, 4 technical tracks, and interactive live demos.</p>
+        </article>
+
+        <!-- 3. Circular Card (Row 1, Center-Right) -->
+        <article class="card card-speakers" id="speakers">
+          <div class="card-icon" aria-hidden="true">&#9733;</div>
+          <h2>Featured Speakers</h2>
+          <p>28 Global Industry Pioneers</p>
+        </article>
+
+        <!-- 4. Tall Vertical Card on Right (Spans 2 Rows) -->
+        <aside class="card card-explore" id="explore">
+          <span class="card-tag tag-green">REGISTRATION OPEN</span>
+          <h2>Learn &amp; Explore</h2>
+          <p>Reserve your pass and pick your primary engineering track.</p>
+
+          <form class="reg-form" action="#" method="post">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" name="name" placeholder="Enter your full name" required />
+
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" name="email" placeholder="you@example.com" required />
+
+            <label for="reg-track">Primary Track</label>
+            <select id="reg-track" name="track">
+              <option value="web">Modern Web &amp; UI Systems</option>
+              <option value="backend">Distributed Backend &amp; Java</option>
+              <option value="ai">Applied AI &amp; Agent Workflows</option>
+              <option value="cloud">Cloud Security &amp; DevOps</option>
+            </select>
+
+            <button type="submit" class="btn-submit">Complete Registration &rarr;</button>
+          </form>
+        </aside>
+
+        <!-- 5. Wide Rectangular Card A (Row 2, Left) -->
+        <article class="card card-schedule" id="schedule">
+          <div class="card-icon" aria-hidden="true">&#128197;</div>
+          <div>
+            <h2>Conference Schedule</h2>
+            <p>
+              <strong>Day 1:</strong> Opening Keynotes &amp; AI Systems &bull;
+              <strong>Day 2:</strong> Deep-Dive Workshops &bull;
+              <strong>Day 3:</strong> Live Architecture Hackathon
+            </p>
+          </div>
+        </article>
+
+        <article class="card card-workshops">
+          <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+          <div>
+            <h2>Hands-On Labs</h2>
+            <p>
+              Build responsive CSS Grid interfaces, resilient APIs, and cloud-native services with step-by-step mentor
+              guidance.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Tech Conference. All rights reserved.</p>
+      <p>Contact: hello@techconference.dev &bull; Melbourne, VIC</p>
+      <ul class="social-links">
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">X / Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+
+</html>

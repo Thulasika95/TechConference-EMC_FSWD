@@ -121,7 +121,6 @@ body {
 .gradient-text {
   background: linear-gradient(120deg, #0284c7, #4f46e5, #059669);
   background-size: 200% auto;
-  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   animation: gradientMove 5s linear infinite;
